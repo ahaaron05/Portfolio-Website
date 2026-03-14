@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aaron Ludwig | Designer/Artist</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #111;
+            color: #eee;
+        }
+
+        header {
+            text-align: center;
+            padding: 40px 20px;
+            font-size: 28px;
+            letter-spacing: 2px;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            border-bottom: 1px solid #333;
+            padding-bottom: 10px;
+        }
+
+        nav button {
+            background: none;
+            border: none;
+            color: #eee;
+            font-size: 16px;
+            cursor: pointer;
+            padding: 10px 15px;
+        }
+
+        nav button:hover {
+            border-bottom: 2px solid #fff;
+        }
+
+        .tab {
+            display: none;
+            max-width: 900px;
+            margin: auto;
+            padding: 40px 20px;
+        }
+
+        .active {
+            display: block;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: #1b1b1b;
+            padding: 20px;
+            border-radius: 6px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            color: #777;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    Aaron Ludwig — Designer / Artist / Builder
+</header>
+
+<nav>
+    <button onclick="openTab('about')">About</button>
+    <button onclick="openTab('designs')">Designs</button>
+    <button onclick="openTab('art')">Art</button>
+    <button onclick="openTab('software')">Software</button>
+    <button onclick="openTab('music')">Music</button>
+</nav>
+
+<div id="about" class="tab active">
+    <h2>About Me</h2>
+    <p>
+        I'm a multidisciplinary designer interested in visual systems,
+        concept design, software, and music. My work combines drawing,
+        technology, and creative experimentation.
+    </p>
+</div>
+
+<div id="designs" class="tab">
+    <h2>Design Projects</h2>
+    <div class="grid">
+        <div class="card">Project 1</div>
+        <div class="card">Project 2</div>
+        <div class="card">Project 3</div>
+    </div>
+</div>
+
+<div id="art" class="tab">
+    <h2>Art</h2>
+    <div class="grid">
+        <div class="card">Sketches</div>
+        <div class="card">Paintings</div>
+        <div class="card">Concept Art</div>
+    </div>
+</div>
+
+<div id="software" class="tab">
+    <h2>Software</h2>
+    <div class="grid">
+        <div class="card">Star Garden - Calorie Tracker</div>
+        <div class="card">RadianFlow - Water Simulation</div>
+    </div>
+</div>
+
+<div id="music" class="tab">
+    <h2>Music</h2>
+    <div class="grid">
+        <div class="card">The Tragedy of Mo Se Fraux (EP)</div>
+        <div class="card">Live Performances</div>
+    </div>
+</div>
+
+<footer>
+    © 2026 Aaron Ludwig
+</footer>
+
+<script>
+function openTab(tabName) {
+    const tabs = document.querySelectorAll(".tab");
+
+    tabs.forEach(tab => {
+        tab.classList.remove("active");
+    });
+
+    document.getElementById(tabName).classList.add("active");
+}
+</script>
+
+</body>
+</html>
